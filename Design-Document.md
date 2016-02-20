@@ -1,2 +1,0 @@
-
-GOOF Talk Design Document
