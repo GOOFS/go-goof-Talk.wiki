@@ -35,4 +35,4 @@ There will be some other functions to handle logout, shutdown and errors in both
 
 ## 3. Diagrams
 
-![Use Case Diagram ](https://raw.githubusercontent.com/GOOFS/go-goof-Talk/master/Images/usecase.png) 
+![Use Case Diagram ](https://raw.githubusercontent.com/GOOFS/go-goof-Talk/master/img/usecase.png) 
